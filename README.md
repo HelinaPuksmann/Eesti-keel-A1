@@ -18,6 +18,6 @@ Kopeeri soovitud harjutuse link ja jaga seda õppijatega.
 
 - [Kata laud!](https://helinapuksmann.github.io/Eesti-keel-A1/kata-laud/)
 
-- [Mis juhtus? – rollikaardid ja kuulamismängud (B1)](https://helinapuksmann.github.io/Eesti-keel-A1/Rollikaardid.html)
+- [Mis juhtus? – rollikaardid ja kuulamismängud (B1), sh „Hani bussis“](https://helinapuksmann.github.io/Eesti-keel-A1/Rollikaardid.html)
 
 [A1 õppematerjalide avaleht](https://helinapuksmann.github.io/Eesti-keel-A1/)
