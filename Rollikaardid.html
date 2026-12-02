@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fbf5f4">
-<title>Rollikaardid</title>
+<title>Hani bussis · Rollikaardid</title>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; min-height: 100vh; background: linear-gradient(150deg,#fbf2f5,#fbf8ef 55%,#f3edf9); color: #392d3e; font: 1.05rem/1.65 system-ui, sans-serif; }
@@ -96,13 +96,13 @@
   const listeningStories = {
     soome: {
       title: 'Hani bussis',
-      text: 'Eelmisel laupäeval sõitis Mari laevaga Helsingisse. Sadamas läks ta bussi peale ja istus akna alla. Järgmises peatuses tuli bussi noormees valges hanekostüümis. Hane pea peal oli punane müts. Noormees istus Mari kõrvale. Natukese aja pärast tõusis ta püsti ja proovis nokaga nuppu vajutada. Nokk ei ulatunud nupuni ja Mari aitas teda. Nad läksid samas peatuses bussist välja. Noormees töötas pagaripoes ja kutsus tänaval inimesi poodi. Mari küsis: „Kas teil on hanedele ka midagi süüa?“ Noormees tõstis hane pea üles ja vastas: „Hanedele on meil kaneelisaiad.“ Mari ostis ühe saia. Õhtul nägi ta noormeest jälle bussipeatuses. Seekord oli hane pea tal kaenlas ja punane müts tema enda peas.',
+      text: 'Eelmisel laupäeval sõitis Mari laevaga Helsingisse. Sadamas läks ta bussi peale ja istus akna alla. Järgmises peatuses tuli bussi noormees valges hanekostüümis. Hane pea peal oli punane müts. Noormees istus Mari kõrvale. Natukese aja pärast tõusis ta püsti ja vajutas nokaga nuppu ja läks bussist välja. Mari väljus samas peatuses. Noormees töötas pagaripoes ja kutsus tänaval inimesi poodi. Mari küsis: „Kas teil on hanedele ka midagi süüa?“ Noormees tõstis hane pea üles ja vastas: „Hanedele on meil kaneelisaiad.“ Mari ostis ühe saia. Õhtul nägi ta noormeest jälle bussipeatuses. Seekord oli hane pea tal kaenlas ja punane müts tema enda peas.',
       verbs: 'sõitis, istus, tuli, vajutas, ostis',
       ending: 'Järgmisel hommikul läks noormees …',
       questions: [
         ['Mari sõitis Helsingisse laevaga.', true, 'Mari sõitis laevaga Helsingisse.'],
         ['Hanekostüümil oli roheline müts.', false, 'Hane pea peal oli punane müts.'],
-        ['Mari aitas noormehel bussis nuppu vajutada.', true, 'Noormehe nokk ei ulatunud nupuni.'],
+        ['Mari aitas noormehel bussis nuppu vajutada.', false, 'Noormees vajutas ise nokaga nuppu ja läks bussist välja.'],
         ['Pärast bussisõitu läks noormees raamatupoodi.', false, 'Ta läks pagaripoodi.'],
         ['Mari nägi õhtul noormeest uuesti.', true, 'Mari nägi teda bussipeatuses.']
       ]
