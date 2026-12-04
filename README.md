@@ -22,6 +22,8 @@ Kopeeri soovitud harjutuse link ja jaga seda õppijatega.
 
 - [Kata laud!](https://helinapuksmann.github.io/Eesti-keel-A1/kata-laud/)
 
+- [Kaisa Rebane – kuulamine (A1)](https://helinapuksmann.github.io/Eesti-keel-A1/Kaisa_Rebane_A1_kuulamine.html)
+
 ## Õppijatele jagatavad B1 harjutused
 
 - [Sihitis](https://helinapuksmann.github.io/Eesti-keel-B1/Sihitis_B1.html)
