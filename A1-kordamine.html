@@ -168,13 +168,13 @@ const tasks = [
     ]
   },
   {
-    title: "Loe ja vasta", note: "5. peatükk · Loe teksti. Vasta ühe sõnaga või kirjuta kellaaeg numbritega.",
+    title: "Loe ja vasta", note: "5. peatükk · Loe teksti ja vasta küsimustele. Kirjuta kellaajad sõnadega, näiteks „kell seitse“.",
     context: "<blockquote>Liisa sünnipäev on laupäeval. Liisa ärkab kell 8.00. Kell 12.30 läheb ta koos vennaga poodi. Kell 16.00 tulevad sõbrad Liisa juurde.</blockquote>",
     questions: [
       ["Mis päeval on Liisa sünnipäev?", "laupäeval"],
-      ["Mis kell läheb Liisa poodi?", ["12.30", "12:30"], true],
+      ["Mis kell läheb Liisa poodi?", ["pool üks", "kell pool üks", "pool üks päeval", "kell pool üks päeval", "kaksteist kolmkümmend", "kell kaksteist kolmkümmend"], true],
       ["Kes lähevad poodi? Liisa ja tema __.", "vend"],
-      ["Mis kell tulevad sõbrad?", ["16.00", "16:00", "16"], true]
+      ["Mis kell tulevad sõbrad?", ["neli", "kell neli", "neli päeval", "kell neli päeval", "kuusteist", "kell kuusteist", "kuusteist null null", "kell kuusteist null null"], true]
     ]
   },
   {
